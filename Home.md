@@ -1,0 +1,1 @@
+Welcome to the ConnectedTexturesMod for Fabric wiki! This wiki was created to document the changes between CTMF and the original CTM, as well as to provide explanations for features that were not discussed in CTM's wiki.
